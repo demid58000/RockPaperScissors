@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Камень, Ножницы, Бумага</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Камень, Ножницы, Бумага</h1>
+        
+        <div class="score-board">
+            <div class="score-item">
+                <h3>Вы</h3>
+                <span id="playerScore">0</span>
+            </div>
+            <div class="score-item">
+                <h3>Ничья</h3>
+                <span id="drawScore">0</span>
+            </div>
+            <div class="score-item">
+                <h3>Компьютер</h3>
+                <span id="computerScore">0</span>
+            </div>
+        </div>
+
+        <div class="game-area">
+            <div class="choice-section">
+                <h2>Ваш выбор:</h2>
+                <div class="choices">
+                    <button class="choice-btn" data-choice="rock">
+                        <span class="emoji">✊</span>
+                        <span>Камень</span>
+                    </button>
+                    <button class="choice-btn" data-choice="paper">
+                        <span class="emoji">✋</span>
+                        <span>Бумага</span>
+                    </button>
+                    <button class="choice-btn" data-choice="scissors">
+                        <span class="emoji">✌️</span>
+                        <span>Ножницы</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="result-section">
+                <div class="result-display">
+                    <div class="player-choice">
+                        <h3>Вы выбрали:</h3>
+                        <div id="playerChoice" class="choice-display">-</div>
+                    </div>
+                    <div class="vs">VS</div>
+                    <div class="computer-choice">
+                        <h3>Компьютер выбрал:</h3>
+                        <div id="computerChoice" class="choice-display">-</div>
+                    </div>
+                </div>
+                <div id="resultMessage" class="result-message">Сделайте выбор!</div>
+            </div>
+        </div>
+
+        <button id="resetBtn" class="reset-btn">Сбросить счет</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
